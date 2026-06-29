@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Problema 13 | Examen 04</title>
+  <meta name="description" content="Problema 13 | Examen 04" />
+  <meta name="generator" content="bookdown 0.47 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Problema 13 | Examen 04" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Problema 13 | Examen 04" />
+  
+  
+  
+
+<meta name="author" content="John Rodríguez" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="problema-12.html"/>
+<link rel="next" href="problema-14.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html#section" id="toc-section"></a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html"><i class="fa fa-check"></i>Problema 01</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#enunciado"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#marco-conceptual"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#datos-y-supuestos"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#estrategia-de-soluci%C3%B3n"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#soluci%C3%B3n-paso-a-paso-detallada"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#paso-1.-resumir-los-datos-relevantes"><i class="fa fa-check"></i>Paso 1. Resumir los datos relevantes</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#paso-2.-estimar-la-probabilidad-modificada-de-cero-claims"><i class="fa fa-check"></i>Paso 2. Estimar la probabilidad modificada de cero claims</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#paso-3.-estimar-el-par%C3%A1metro-geom%C3%A9trico-beta-usando-los-positivos"><i class="fa fa-check"></i>Paso 3. Estimar el parámetro geométrico <span class="math inline">\(\beta\)</span> usando los positivos</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#paso-4.-calcular-la-probabilidad-ajustada-de-exactamente-dos-claims"><i class="fa fa-check"></i>Paso 4. Calcular la probabilidad ajustada de exactamente dos claims</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#conexi%C3%B3n-conceptual"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-01.html"><a href="problema-01.html#respuesta-final"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html"><i class="fa fa-check"></i>Problema 02</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#enunciado-1"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-1"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#marco-conceptual-1"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#datos-y-supuestos-1"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#estrategia-de-soluci%C3%B3n-1"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#soluci%C3%B3n-paso-a-paso-detallada-1"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#paso-1.-escribir-el-valor-presente-del-beneficio"><i class="fa fa-check"></i>Paso 1. Escribir el valor presente del beneficio</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#paso-2.-escribir-el-valor-presente-de-las-primas"><i class="fa fa-check"></i>Paso 2. Escribir el valor presente de las primas</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#paso-3.-construir-la-p%C3%A9rdida-aleatoria-l"><i class="fa fa-check"></i>Paso 3. Construir la pérdida aleatoria <span class="math inline">\(L\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#paso-4.-usar-el-principio-de-equivalencia-para-hallar-p"><i class="fa fa-check"></i>Paso 4. Usar el principio de equivalencia para hallar <span class="math inline">\(P\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#paso-5.-reexpresar-p-en-t%C3%A9rminos-de-bar-a_x"><i class="fa fa-check"></i>Paso 5. Reexpresar <span class="math inline">\(P\)</span> en términos de <span class="math inline">\(\bar A_x\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#paso-6.-sustituir-p-en-la-p%C3%A9rdida-aleatoria"><i class="fa fa-check"></i>Paso 6. Sustituir <span class="math inline">\(P\)</span> en la pérdida aleatoria</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-1"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#conexi%C3%B3n-conceptual-1"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-1"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-02.html"><a href="problema-02.html#respuesta-final-1"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html"><i class="fa fa-check"></i>Problema 03</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#enunciado-2"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-2"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#marco-conceptual-2"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#datos-y-supuestos-2"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#estrategia-de-soluci%C3%B3n-2"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#soluci%C3%B3n-paso-a-paso-detallada-2"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-2"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#conexi%C3%B3n-conceptual-2"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-2"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-03.html"><a href="problema-03.html#respuesta-final-2"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html"><i class="fa fa-check"></i>Problema 04</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#enunciado-3"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-3"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#marco-conceptual-3"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#datos-y-supuestos-3"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#estrategia-de-soluci%C3%B3n-3"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#soluci%C3%B3n-paso-a-paso-detallada-3"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#paso-1.-identificar-el-pago-bruto-del-asegurador-primario"><i class="fa fa-check"></i>Paso 1. Identificar el pago bruto del asegurador primario</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#paso-2.-identificar-el-pago-del-reasegurador"><i class="fa fa-check"></i>Paso 2. Identificar el pago del reasegurador</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#paso-3.-verificar-el-tramo-relevante"><i class="fa fa-check"></i>Paso 3. Verificar el tramo relevante</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#paso-4.-escribir-el-pago-neto-del-asegurador-primario"><i class="fa fa-check"></i>Paso 4. Escribir el pago neto del asegurador primario</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#paso-5.-igualar-el-pago-del-reasegurador-con-el-pago-neto-del-primario"><i class="fa fa-check"></i>Paso 5. Igualar el pago del reasegurador con el pago neto del primario</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#paso-6.-confirmar-la-igualdad-num%C3%A9ricamente"><i class="fa fa-check"></i>Paso 6. Confirmar la igualdad numéricamente</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-3"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#conexi%C3%B3n-conceptual-3"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-3"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-04.html"><a href="problema-04.html#respuesta-final-3"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html"><i class="fa fa-check"></i>Problema 05</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#enunciado-4"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-4"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#marco-conceptual-4"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#datos-y-supuestos-4"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#estrategia-de-soluci%C3%B3n-4"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#soluci%C3%B3n-paso-a-paso-detallada-4"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#paso-1.-definir-la-p%C3%B3liza-base-f-sin-gastos"><i class="fa fa-check"></i>Paso 1. Definir la póliza base F sin gastos</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#paso-2.-escribir-el-valor-de-p%C3%B3liza-al-tiempo-5-para-f"><i class="fa fa-check"></i>Paso 2. Escribir el valor de póliza al tiempo 5 para F</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#paso-3.-comparar-las-p%C3%B3lizas-g-y-h-con-gastos-iniciales"><i class="fa fa-check"></i>Paso 3. Comparar las pólizas G y H con gastos iniciales</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#paso-4.-comparar-la-p%C3%B3liza-i-con-gasto-recurrente-de-mantenimiento"><i class="fa fa-check"></i>Paso 4. Comparar la póliza I con gasto recurrente de mantenimiento</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#paso-5.-comparar-la-p%C3%B3liza-j-con-gasto-de-claim"><i class="fa fa-check"></i>Paso 5. Comparar la póliza J con gasto de claim</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#paso-6.-combinar-todos-los-resultados"><i class="fa fa-check"></i>Paso 6. Combinar todos los resultados</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-4"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#conexi%C3%B3n-conceptual-4"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-4"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-05.html"><a href="problema-05.html#respuesta-final-4"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html"><i class="fa fa-check"></i>Problema 06</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#enunciado-5"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-5"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#marco-conceptual-5"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#datos-y-supuestos-5"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#estrategia-de-soluci%C3%B3n-5"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#soluci%C3%B3n-paso-a-paso-detallada-5"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#paso-1.-definir-la-variable-aleatoria-z"><i class="fa fa-check"></i>Paso 1. Definir la variable aleatoria <span class="math inline">\(Z\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#paso-2.-calcular-el-apv-del-seguro-temporal-de-20-a%C3%B1os"><i class="fa fa-check"></i>Paso 2. Calcular el APV del seguro temporal de 20 años</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#paso-3.-calcular-ez"><i class="fa fa-check"></i>Paso 3. Calcular <span class="math inline">\(E[Z]\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#paso-4.-preparar-el-segundo-momento-ez2"><i class="fa fa-check"></i>Paso 4. Preparar el segundo momento <span class="math inline">\(E[Z^2]\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#paso-5.-calcular-2a1_45overline20"><i class="fa fa-check"></i>Paso 5. Calcular <span class="math inline">\({}^{2}A^1_{45:\overline{20}|}\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#paso-6.-calcular-ez2"><i class="fa fa-check"></i>Paso 6. Calcular <span class="math inline">\(E[Z^2]\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#paso-7.-calcular-la-varianza"><i class="fa fa-check"></i>Paso 7. Calcular la varianza</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-5"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#conexi%C3%B3n-conceptual-5"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-5"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-06.html"><a href="problema-06.html#respuesta-final-5"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html"><i class="fa fa-check"></i>Problema 07</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#enunciado-6"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-6"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#marco-conceptual-6"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#datos-y-supuestos-6"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#estrategia-de-soluci%C3%B3n-6"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#soluci%C3%B3n-paso-a-paso-detallada-6"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#paso-1.-identificar-los-dos-escenarios-posibles-desde-tiempo-1"><i class="fa fa-check"></i>Paso 1. Identificar los dos escenarios posibles desde tiempo 1</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#paso-2.-calcular-la-diferencia-entre-los-dos-valores-de-p%C3%A9rdida"><i class="fa fa-check"></i>Paso 2. Calcular la diferencia entre los dos valores de pérdida</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#paso-3.-aplicar-la-f%C3%B3rmula-bernoulli-de-varianza"><i class="fa fa-check"></i>Paso 3. Aplicar la fórmula Bernoulli de varianza</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#paso-4.-redondear-a-la-opci%C3%B3n-de-respuesta"><i class="fa fa-check"></i>Paso 4. Redondear a la opción de respuesta</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-6"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#conexi%C3%B3n-conceptual-6"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-6"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-07.html"><a href="problema-07.html#respuesta-final-6"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html"><i class="fa fa-check"></i>Problema 08</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#enunciado-7"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-7"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#marco-conceptual-7"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#datos-y-supuestos-7"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#estrategia-de-soluci%C3%B3n-7"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#soluci%C3%B3n-paso-a-paso-detallada-7"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#paso-1.-identificar-la-cantidad-pedida"><i class="fa fa-check"></i>Paso 1. Identificar la cantidad pedida</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#paso-2.-calcular-_kp_30-para-los-primeros-5-a%C3%B1os"><i class="fa fa-check"></i>Paso 2. Calcular <span class="math inline">\({}_kp_{30}\)</span> para los primeros 5 años</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#paso-3.-calcular-_kp_30-para-los-a%C3%B1os-6-a-15"><i class="fa fa-check"></i>Paso 3. Calcular <span class="math inline">\({}_kp_{30}\)</span> para los años 6 a 15</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#paso-4.-sumar-ambas-partes"><i class="fa fa-check"></i>Paso 4. Sumar ambas partes</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-7"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#conexi%C3%B3n-conceptual-7"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-7"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-08.html"><a href="problema-08.html#respuesta-final-7"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html"><i class="fa fa-check"></i>Problema 09</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#enunciado-8"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-8"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#marco-conceptual-8"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#datos-y-supuestos-8"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#estrategia-de-soluci%C3%B3n-8"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#soluci%C3%B3n-paso-a-paso-detallada-8"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#paso-1.-calcular-la-prima-neta-p-al-inicio"><i class="fa fa-check"></i>Paso 1. Calcular la prima neta <span class="math inline">\(P\)</span> al inicio</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#paso-2.-calcular-el-epv-de-las-primas"><i class="fa fa-check"></i>Paso 2. Calcular el EPV de las primas</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#paso-3.-aplicar-el-principio-de-equivalencia"><i class="fa fa-check"></i>Paso 3. Aplicar el principio de equivalencia</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#paso-4.-condicionar-en-k_x0"><i class="fa fa-check"></i>Paso 4. Condicionar en <span class="math inline">\(K_x&gt;0\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#paso-5.-escribir-la-p%C3%A9rdida-prospectiva-en-tiempo-1"><i class="fa fa-check"></i>Paso 5. Escribir la pérdida prospectiva en tiempo 1</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#paso-6.-calcular-la-varianza-condicional"><i class="fa fa-check"></i>Paso 6. Calcular la varianza condicional</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-8"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#conexi%C3%B3n-conceptual-8"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-8"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-09.html"><a href="problema-09.html#respuesta-final-8"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html"><i class="fa fa-check"></i>Problema 10</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#enunciado-9"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-9"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#marco-conceptual-9"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#datos-y-supuestos-9"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#estrategia-de-soluci%C3%B3n-9"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#soluci%C3%B3n-paso-a-paso-detallada-9"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-9"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#conexi%C3%B3n-conceptual-9"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-9"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-10.html"><a href="problema-10.html#respuesta-final-9"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html"><i class="fa fa-check"></i>Problema 11</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#enunciado-10"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-10"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#marco-conceptual-10"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#datos-y-supuestos-10"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#estrategia-de-soluci%C3%B3n-10"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#soluci%C3%B3n-paso-a-paso-detallada-10"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#paso-1.-separar-el-beneficio-10-de-la-variable-de-descuento"><i class="fa fa-check"></i>Paso 1. Separar el beneficio 10 de la variable de descuento</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#paso-2.-calcular-las-constantes-de-inter%C3%A9s"><i class="fa fa-check"></i>Paso 2. Calcular las constantes de interés</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#paso-3.-expresar-las-probabilidades-de-muerte-por-a%C3%B1o-usando-sult"><i class="fa fa-check"></i>Paso 3. Expresar las probabilidades de muerte por año usando SULT</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#paso-4.-calcular-ez"><i class="fa fa-check"></i>Paso 4. Calcular <span class="math inline">\(E[Z]\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#paso-5.-calcular-ez2"><i class="fa fa-check"></i>Paso 5. Calcular <span class="math inline">\(E[Z^2]\)</span></a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#paso-6.-calcular-varianza-y-desviaci%C3%B3n-est%C3%A1ndar"><i class="fa fa-check"></i>Paso 6. Calcular varianza y desviación estándar</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-10"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#conexi%C3%B3n-conceptual-10"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-10"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-11.html"><a href="problema-11.html#respuesta-final-10"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html"><i class="fa fa-check"></i>Problema 12</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#enunciado-11"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-11"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#marco-conceptual-11"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#datos-y-supuestos-11"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#estrategia-de-soluci%C3%B3n-11"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#soluci%C3%B3n-paso-a-paso-detallada-11"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-11"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#conexi%C3%B3n-conceptual-11"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-11"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-12.html"><a href="problema-12.html#respuesta-final-11"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html"><i class="fa fa-check"></i>Problema 13</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#enunciado-12"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-12"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#marco-conceptual-12"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#datos-y-supuestos-12"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#estrategia-de-soluci%C3%B3n-12"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#soluci%C3%B3n-paso-a-paso-detallada-12"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#paso-1.-determinar-cu%C3%A1nto-tiempo-pas%C3%B3-entre-las-dos-discapacidades"><i class="fa fa-check"></i>Paso 1. Determinar cuánto tiempo pasó entre las dos discapacidades</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#paso-2.-aplicar-el-elimination-period-al-segundo-per%C3%ADodo-de-discapacidad"><i class="fa fa-check"></i>Paso 2. Aplicar el elimination period al segundo período de discapacidad</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#paso-3.-convertir-el-benefit-term-en-n%C3%BAmero-de-pagos-mensuales"><i class="fa fa-check"></i>Paso 3. Convertir el benefit term en número de pagos mensuales</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#paso-4.-encontrar-la-fecha-del-pago-n%C3%BAmero-48"><i class="fa fa-check"></i>Paso 4. Encontrar la fecha del pago número 48</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-12"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#conexi%C3%B3n-conceptual-12"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-12"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-13.html"><a href="problema-13.html#respuesta-final-12"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html"><i class="fa fa-check"></i>Problema 14</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#enunciado-13"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-13"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#marco-conceptual-13"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#datos-y-supuestos-13"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#estrategia-de-soluci%C3%B3n-13"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#soluci%C3%B3n-paso-a-paso-detallada-13"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#paso-1.-convertir-la-tasa-y-el-vencimiento-a-unidades-consistentes"><i class="fa fa-check"></i>Paso 1. Convertir la tasa y el vencimiento a unidades consistentes</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#paso-2.-calcular-las-probabilidades-neutrales-al-riesgo"><i class="fa fa-check"></i>Paso 2. Calcular las probabilidades neutrales al riesgo</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#paso-3.-calcular-precios-terminales-y-payoffs-de-la-put"><i class="fa fa-check"></i>Paso 3. Calcular precios terminales y payoffs de la put</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#paso-4.-calcular-las-probabilidades-terminales-y-el-payoff-esperado"><i class="fa fa-check"></i>Paso 4. Calcular las probabilidades terminales y el payoff esperado</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#paso-5.-descontar-el-payoff-esperado-al-tiempo-0"><i class="fa fa-check"></i>Paso 5. Descontar el payoff esperado al tiempo 0</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#paso-6.-atajo-conceptual-de-verificaci%C3%B3n"><i class="fa fa-check"></i>Paso 6. Atajo conceptual de verificación</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-13"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#conexi%C3%B3n-conceptual-13"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-13"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-14.html"><a href="problema-14.html#respuesta-final-13"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html"><i class="fa fa-check"></i>Problema 15</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#enunciado-14"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-14"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#marco-conceptual-14"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#datos-y-supuestos-14"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#estrategia-de-soluci%C3%B3n-14"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#soluci%C3%B3n-paso-a-paso-detallada-14"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#paso-1.-calcular-la-comisi%C3%B3n-y-el-flujo-neto-de-prima"><i class="fa fa-check"></i>Paso 1. Calcular la comisión y el flujo neto de prima</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#paso-2.-identificar-la-edad-usada-en-la-recursi%C3%B3n"><i class="fa fa-check"></i>Paso 2. Identificar la edad usada en la recursión</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#paso-3.-calcular-_10vg-usando-la-recursi%C3%B3n-bruta"><i class="fa fa-check"></i>Paso 3. Calcular <span class="math inline">\({}_{10}V^g\)</span> usando la recursión bruta</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#paso-4.-interpolar-linealmente-hasta-tiempo-9.5"><i class="fa fa-check"></i>Paso 4. Interpolar linealmente hasta tiempo 9.5</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-14"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#conexi%C3%B3n-conceptual-14"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-14"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-15.html"><a href="problema-15.html#respuesta-final-14"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html"><i class="fa fa-check"></i>Problema 16</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#enunciado-15"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-15"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#marco-conceptual-15"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#datos-y-supuestos-15"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#estrategia-de-soluci%C3%B3n-15"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#soluci%C3%B3n-paso-a-paso-detallada-15"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#paso-1.-determinar-la-fecha-promedio-futura-de-p%C3%A9rdida"><i class="fa fa-check"></i>Paso 1. Determinar la fecha promedio futura de pérdida</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#paso-2.-convertir-la-pendiente-log-lineal-en-factor-de-tendencia"><i class="fa fa-check"></i>Paso 2. Convertir la pendiente log-lineal en factor de tendencia</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#paso-3.-proyectar-el-loss-cost-de-ay4"><i class="fa fa-check"></i>Paso 3. Proyectar el loss cost de AY4</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#paso-4.-proyectar-el-loss-cost-de-ay3"><i class="fa fa-check"></i>Paso 4. Proyectar el loss cost de AY3</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#paso-5.-aplicar-los-pesos-de-experiencia"><i class="fa fa-check"></i>Paso 5. Aplicar los pesos de experiencia</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-15"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#conexi%C3%B3n-conceptual-15"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-15"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-16.html"><a href="problema-16.html#respuesta-final-15"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html"><i class="fa fa-check"></i>Problema 17</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#enunciado-16"><i class="fa fa-check"></i>0. Enunciado</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-16"><i class="fa fa-check"></i>1. Qué se está evaluando (alineación SOA)</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#marco-conceptual-16"><i class="fa fa-check"></i>2. Marco conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#datos-y-supuestos-16"><i class="fa fa-check"></i>3. Datos y supuestos</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#estrategia-de-soluci%C3%B3n-16"><i class="fa fa-check"></i>4. Estrategia de solución</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#soluci%C3%B3n-paso-a-paso-detallada-16"><i class="fa fa-check"></i>5. Solución paso a paso (detallada)</a>
+<ul>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#paso-1.-definir-el-deducible-para-el-primer-tramo"><i class="fa fa-check"></i>Paso 1. Definir el deducible para el primer tramo</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#paso-2.-calcular-el-pago-de-la-primera-reclamaci%C3%B3n"><i class="fa fa-check"></i>Paso 2. Calcular el pago de la primera reclamación</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#paso-3.-definir-el-deducible-para-el-segundo-tramo"><i class="fa fa-check"></i>Paso 3. Definir el deducible para el segundo tramo</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#paso-4.-calcular-el-pago-de-la-segunda-reclamaci%C3%B3n"><i class="fa fa-check"></i>Paso 4. Calcular el pago de la segunda reclamación</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#paso-5.-sumar-los-pagos-por-reclamaci%C3%B3n"><i class="fa fa-check"></i>Paso 5. Sumar los pagos por reclamación</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-16"><i class="fa fa-check"></i>6. Verificación e interpretación del resultado</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#conexi%C3%B3n-conceptual-16"><i class="fa fa-check"></i>7. Conexión conceptual</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-16"><i class="fa fa-check"></i>8. Errores comunes (con explicación del porqué)</a></li>
+<li class="chapter" data-level="" data-path="problema-17.html"><a href="problema-17.html#respuesta-final-16"><i class="fa fa-check"></i>9. Respuesta final</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Examen 04</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="problema-13" class="section level1 hasAnchor">
+<h1>Problema 13<a href="problema-13.html#problema-13" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<hr />
+
+<div id="enunciado-12" class="section level2 hasAnchor">
+<h2>0. Enunciado<a href="problema-13.html#enunciado-12" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>A policyholder purchases a disability income insurance policy with the following details:</p>
+<ul>
+<li>A three-month elimination period<br />
+</li>
+<li>A four-year benefit term<br />
+</li>
+<li>Monthly benefit payments<br />
+</li>
+<li>A six-month off period</li>
+</ul>
+<p>The policyholder becomes disabled on May 1, 2023, and remains disabled until September 30, 2023. They return to work but become disabled again on May 1, 2024, and are disabled for the remainder of the benefit term.</p>
+<p>Determine the latest possible date that the last benefit payment will be made.</p>
+<p>A September 1, 2027</p>
+<p>B April 1, 2028</p>
+<p>C May 1, 2028</p>
+<p>D July 1, 2028</p>
+<p>E October 1, 2028</p>
+</div>
+<div id="qué-se-está-evaluando-alineación-soa-12" class="section level2 hasAnchor">
+<h2>1. Qué se está evaluando (alineación SOA)<a href="problema-13.html#qu%C3%A9-se-est%C3%A1-evaluando-alineaci%C3%B3n-soa-12" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Este problema cae principalmente en:</p>
+<ul>
+<li><strong>LO 7(b): Long-Term Insurance Coverages and Retirement Financial Security Programs</strong>: identificar coberturas de largo plazo, incluyendo coberturas de salud como disability income insurance.<br />
+</li>
+<li>En particular, evalúa los conceptos de <strong>elimination period</strong>, <strong>benefit term</strong> y <strong>off period</strong>, que aparecen en la sección de coberturas de salud de largo plazo. La hoja de fórmulas define:
+<ul>
+<li><em>Waiting/elimination period</em>: tiempo que el asegurado debe esperar para recibir beneficios.<br />
+</li>
+<li><em>Benefit term</em>: longitud máxima durante la cual se pagan beneficios.<br />
+</li>
+<li><em>Off period</em>: tiempo mínimo entre dos períodos de discapacidad para que se consideren separados. [R1, Formula Sheet p. 7: Long-Term Coverages in Health Insurance]</li>
+</ul></li>
+</ul>
+<p>La señal clave del enunciado es que no hay interés, mortalidad ni valor presente; todo depende de construir correctamente una <strong>línea de tiempo contractual</strong>. Para resolverlo hay que dominar conteo de meses, interpretación de períodos de espera y la convención de cuándo una segunda discapacidad reinicia el beneficio.</p>
+</div>
+<div id="marco-conceptual-12" class="section level2 hasAnchor">
+<h2>2. Marco conceptual<a href="problema-13.html#marco-conceptual-12" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Un <strong>elimination period</strong> es un período de espera: el asegurado está discapacitado, pero todavía no recibe pagos. En este problema, una discapacidad que comienza el 1 de mayo de 2024 no genera pagos inmediatamente; primero deben transcurrir 3 meses. [R1, Formula Sheet p. 7: waiting/elimination period]</p>
+<p>Un <strong>benefit term</strong> es el máximo intervalo durante el cual se pagan beneficios. Aquí el beneficio se paga mensualmente y el término es de 4 años, por lo que una vez que comienzan los pagos, el contrato permite hasta <span class="math inline">\(4 \times 12 = 48\)</span> pagos mensuales. [R1, Formula Sheet p. 7: benefit term]</p>
+<p>El <strong>off period</strong> determina si dos discapacidades se tratan como una continuación del mismo reclamo o como reclamos separados. Si el asegurado vuelve al trabajo por al menos el off period requerido, la discapacidad posterior se considera separada. En ese caso, se reinicia el tratamiento contractual: se aplica un nuevo elimination period y un nuevo benefit term. [R1, Formula Sheet p. 7: off period]</p>
+<p>Hay dos enfoques posibles: contar todo desde la primera discapacidad o decidir primero si la segunda discapacidad es separada. El segundo enfoque es mejor porque evita el error típico de aplicar el benefit term equivocado. En disability income insurance, la pregunta crítica antes de contar pagos es: <strong>¿la segunda discapacidad pertenece al mismo período o a uno nuevo?</strong></p>
+</div>
+<div id="datos-y-supuestos-12" class="section level2 hasAnchor">
+<h2>3. Datos y supuestos<a href="problema-13.html#datos-y-supuestos-12" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<table>
+<colgroup>
+<col width="17%" />
+<col width="23%" />
+<col width="23%" />
+<col width="17%" />
+<col width="17%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Concepto</th>
+<th align="right">Símbolo</th>
+<th align="right">Valor</th>
+<th>Unidad</th>
+<th>Interpretación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Primer inicio de discapacidad</td>
+<td align="right"><span class="math inline">\(D_1\)</span></td>
+<td align="right">May 1, 2023</td>
+<td>fecha</td>
+<td>Inicio del primer período de discapacidad</td>
+</tr>
+<tr class="even">
+<td>Fin de primera discapacidad</td>
+<td align="right"><span class="math inline">\(R_1\)</span></td>
+<td align="right">September 30, 2023</td>
+<td>fecha</td>
+<td>El asegurado vuelve al trabajo después de esta fecha</td>
+</tr>
+<tr class="odd">
+<td>Segundo inicio de discapacidad</td>
+<td align="right"><span class="math inline">\(D_2\)</span></td>
+<td align="right">May 1, 2024</td>
+<td>fecha</td>
+<td>Inicio del segundo período de discapacidad</td>
+</tr>
+<tr class="even">
+<td>Elimination period</td>
+<td align="right"><span class="math inline">\(e\)</span></td>
+<td align="right">3</td>
+<td>meses</td>
+<td>Tiempo de espera antes de recibir pagos [R1, Formula Sheet p. 7]</td>
+</tr>
+<tr class="odd">
+<td>Benefit term</td>
+<td align="right"><span class="math inline">\(b\)</span></td>
+<td align="right">4</td>
+<td>años</td>
+<td>Longitud máxima durante la cual se pagan beneficios [R1, Formula Sheet p. 7]</td>
+</tr>
+<tr class="even">
+<td>Frecuencia de pagos</td>
+<td align="right"><span class="math inline">\(m\)</span></td>
+<td align="right">12</td>
+<td>pagos/año</td>
+<td>Pagos mensuales</td>
+</tr>
+<tr class="odd">
+<td>Off period</td>
+<td align="right"><span class="math inline">\(o\)</span></td>
+<td align="right">6</td>
+<td>meses</td>
+<td>Tiempo mínimo para que dos discapacidades sean separadas [R1, Formula Sheet p. 7]</td>
+</tr>
+</tbody>
+</table>
+<p>Supuestos usados:</p>
+<ul>
+<li>Contamos el período fuera de discapacidad desde el regreso al trabajo después del 30 de septiembre de 2023 hasta el nuevo inicio de discapacidad el 1 de mayo de 2024. Esto es estándar porque el off period mide el tiempo entre dos períodos de discapacidad.<br />
+</li>
+<li>Como las opciones están dadas en días 1 del mes, usamos la convención de que los pagos mensuales se fechan al inicio de cada mes elegible de beneficio. Esto es razonable en FAM para problemas conceptuales de cronología cuando todas las fechas relevantes son primeros de mes.<br />
+</li>
+<li>El benefit term se interpreta como tiempo durante el cual se pagan beneficios, no como tiempo desde el inicio de la discapacidad. Esto sigue directamente de la definición en la hoja de fórmulas: “maximum length of time over which benefits will be paid.” [R1, Formula Sheet p. 7]</li>
+</ul>
+<p>No hay tasa de interés <span class="math inline">\(i\)</span>, descuento <span class="math inline">\(d\)</span>, fuerza de interés <span class="math inline">\(\delta\)</span> ni valores presentes en este problema; es puramente un problema de timing contractual.</p>
+</div>
+<div id="estrategia-de-solución-12" class="section level2 hasAnchor">
+<h2>4. Estrategia de solución<a href="problema-13.html#estrategia-de-soluci%C3%B3n-12" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Primero construiremos la línea de tiempo de las dos discapacidades. La decisión más importante es comparar el tiempo que el asegurado estuvo de regreso al trabajo con el off period de 6 meses. Si el tiempo fuera de discapacidad es al menos 6 meses, la segunda discapacidad se trata como un reclamo separado.</p>
+<p>Luego, para la segunda discapacidad, aplicaremos el elimination period de 3 meses. Después de ese período, comienzan los pagos mensuales. Como el benefit term es de 4 años y los pagos son mensuales, contamos 48 pagos mensuales. El último pago será el pago número 48, no el pago que ocurre 48 meses después del primero. Este detalle de inclusión es una trampa muy común.</p>
+<p>Recurso principal usado: definiciones contractuales de disability income insurance en la hoja de fórmulas. [R1, Formula Sheet p. 7: Long-Term Coverages in Health Insurance]</p>
+</div>
+<div id="solución-paso-a-paso-detallada-12" class="section level2 hasAnchor">
+<h2>5. Solución paso a paso (detallada)<a href="problema-13.html#soluci%C3%B3n-paso-a-paso-detallada-12" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<div id="paso-1.-determinar-cuánto-tiempo-pasó-entre-las-dos-discapacidades" class="section level3 hasAnchor">
+<h3>Paso 1. Determinar cuánto tiempo pasó entre las dos discapacidades<a href="problema-13.html#paso-1.-determinar-cu%C3%A1nto-tiempo-pas%C3%B3-entre-las-dos-discapacidades" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><strong>Qué hago.</strong> Calculo el tiempo durante el cual el asegurado estuvo de regreso al trabajo entre el primer y el segundo período de discapacidad.</p>
+<p><strong>Por qué.</strong> Necesitamos compararlo con el off period. Si alcanza el off period contractual, la segunda discapacidad se considera separada. [R1, Formula Sheet p. 7: off period]</p>
+<p><strong>Fórmula conceptual.</strong></p>
+<p><span class="math display">\[  
+\text{Discapacidades separadas}  
+\iff  
+\text{tiempo fuera de discapacidad} \ge o  
+\]</span></p>
+<p>donde <span class="math inline">\(o\)</span> es el off period.</p>
+<p><strong>Sustitución y álgebra.</strong></p>
+<p>La primera discapacidad termina el:</p>
+<p><span class="math display">\[  
+R_1 = \text{September 30, 2023}  
+\]</span></p>
+<p>El asegurado vuelve al trabajo desde:</p>
+<p><span class="math display">\[  
+\text{October 1, 2023}  
+\]</span></p>
+<p>hasta antes de la segunda discapacidad:</p>
+<p><span class="math display">\[  
+\text{April 30, 2024}  
+\]</span></p>
+<p>Contamos meses completos:</p>
+<p><span class="math display">\[  
+\text{Oct, Nov, Dec, Jan, Feb, Mar, Apr} = 7 \text{ meses}  
+\]</span></p>
+<p>Comparamos con el off period:</p>
+<p><span class="math display">\[  
+7 \text{ meses} \ge 6 \text{ meses}  
+\]</span></p>
+<p><strong>Resultado intermedio.</strong></p>
+<p>La segunda discapacidad es un <strong>período de discapacidad separado</strong>.</p>
+<p><strong>Interpretación.</strong></p>
+<p>Esto significa que el segundo reclamo no es continuación del primero. Por lo tanto, se aplica nuevamente el elimination period y se puede usar un nuevo benefit term.</p>
+<hr />
+</div>
+<div id="paso-2.-aplicar-el-elimination-period-al-segundo-período-de-discapacidad" class="section level3 hasAnchor">
+<h3>Paso 2. Aplicar el elimination period al segundo período de discapacidad<a href="problema-13.html#paso-2.-aplicar-el-elimination-period-al-segundo-per%C3%ADodo-de-discapacidad" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><strong>Qué hago.</strong> Encuentro cuándo comienzan los pagos de beneficio para la segunda discapacidad.</p>
+<p><strong>Por qué.</strong> El elimination period es el tiempo que el asegurado debe esperar antes de recibir beneficios. [R1, Formula Sheet p. 7: waiting/elimination period]</p>
+<p><strong>Fórmula conceptual.</strong></p>
+<p><span class="math display">\[  
+\text{fecha de inicio de beneficios}  
+=  
+D_2 + e  
+\]</span></p>
+<p>donde:</p>
+<ul>
+<li><span class="math inline">\(D_2\)</span> es la fecha de inicio de la segunda discapacidad,<br />
+</li>
+<li><span class="math inline">\(e\)</span> es el elimination period.</li>
+</ul>
+<p><strong>Sustitución y álgebra.</strong></p>
+<p>La segunda discapacidad empieza el:</p>
+<p><span class="math display">\[  
+D_2 = \text{May 1, 2024}  
+\]</span></p>
+<p>El elimination period es:</p>
+<p><span class="math display">\[  
+e = 3 \text{ meses}  
+\]</span></p>
+<p>Entonces:</p>
+<p><span class="math display">\[  
+D_2 + e  
+=  
+\text{May 1, 2024} + 3 \text{ meses}  
+=  
+\text{August 1, 2024}  
+\]</span></p>
+<p><strong>Resultado intermedio.</strong></p>
+<p>El primer pago mensual elegible del segundo reclamo ocurre el:</p>
+<p><span class="math display">\[  
+\text{August 1, 2024}  
+\]</span></p>
+<p><strong>Interpretación.</strong></p>
+<p>Los meses de mayo, junio y julio de 2024 forman el período de espera. El primer mes de beneficio empieza el 1 de agosto de 2024.</p>
+<hr />
+</div>
+<div id="paso-3.-convertir-el-benefit-term-en-número-de-pagos-mensuales" class="section level3 hasAnchor">
+<h3>Paso 3. Convertir el benefit term en número de pagos mensuales<a href="problema-13.html#paso-3.-convertir-el-benefit-term-en-n%C3%BAmero-de-pagos-mensuales" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><strong>Qué hago.</strong> Convierto 4 años de beneficios mensuales a número total de pagos.</p>
+<p><strong>Por qué.</strong> El benefit term mide el máximo tiempo durante el cual se pagan beneficios. Como los pagos son mensuales, debemos contar pagos mensuales, no solo años calendario. [R1, Formula Sheet p. 7: benefit term]</p>
+<p><strong>Fórmula.</strong></p>
+<p><span class="math display">\[  
+N = b \times m  
+\]</span></p>
+<p>donde:</p>
+<ul>
+<li><span class="math inline">\(N\)</span> es el número de pagos,<br />
+</li>
+<li><span class="math inline">\(b\)</span> es el benefit term en años,<br />
+</li>
+<li><span class="math inline">\(m\)</span> es el número de pagos por año.</li>
+</ul>
+<p><strong>Sustitución y álgebra.</strong></p>
+<p><span class="math display">\[  
+N = 4 \times 12 = 48  
+\]</span></p>
+<p><strong>Resultado intermedio.</strong></p>
+<p>Hay hasta:</p>
+<p><span class="math display">\[  
+48 \text{ pagos mensuales}  
+\]</span></p>
+<p><strong>Interpretación.</strong></p>
+<p>Desde el primer pago de agosto 1, 2024, se cuentan 48 pagos mensuales en total.</p>
+<hr />
+</div>
+<div id="paso-4.-encontrar-la-fecha-del-pago-número-48" class="section level3 hasAnchor">
+<h3>Paso 4. Encontrar la fecha del pago número 48<a href="problema-13.html#paso-4.-encontrar-la-fecha-del-pago-n%C3%BAmero-48" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><strong>Qué hago.</strong> Cuento 48 pagos mensuales empezando con August 1, 2024 como el pago número 1.</p>
+<p><strong>Por qué.</strong> El error típico es sumar 48 meses completos al primer pago. Pero si August 1, 2024 es el primer pago, entonces el pago número 48 ocurre 47 meses después.</p>
+<p><strong>Fórmula.</strong></p>
+<p>Si el primer pago es en la fecha <span class="math inline">\(P_1\)</span>, entonces el pago número <span class="math inline">\(N\)</span> ocurre en:</p>
+<p><span class="math display">\[  
+P_N = P_1 + (N-1)\text{ meses}  
+\]</span></p>
+<p><strong>Sustitución y álgebra.</strong></p>
+<p>Tenemos:</p>
+<p><span class="math display">\[  
+P_1 = \text{August 1, 2024}  
+\]</span></p>
+<p>y:</p>
+<p><span class="math display">\[  
+N = 48  
+\]</span></p>
+<p>Por lo tanto:</p>
+<p><span class="math display">\[  
+P_{48}  
+=  
+\text{August 1, 2024} + (48-1)\text{ meses}  
+\]</span></p>
+<p><span class="math display">\[  
+P_{48}  
+=  
+\text{August 1, 2024} + 47\text{ meses}  
+\]</span></p>
+<p>Descomponemos:</p>
+<p><span class="math display">\[  
+47 \text{ meses}  
+=  
+36 \text{ meses} + 11 \text{ meses}  
+\]</span></p>
+<p>Entonces:</p>
+<p><span class="math display">\[  
+\text{August 1, 2024} + 36\text{ meses}  
+=  
+\text{August 1, 2027}  
+\]</span></p>
+<p>y:</p>
+<p><span class="math display">\[  
+\text{August 1, 2027} + 11\text{ meses}  
+=  
+\text{July 1, 2028}  
+\]</span></p>
+<p><strong>Resultado intermedio.</strong></p>
+<p>El último pago mensual posible es:</p>
+<p><span class="math display">\[  
+\text{July 1, 2028}  
+\]</span></p>
+<p><strong>Interpretación.</strong></p>
+<p>El asegurado permanece discapacitado durante todo el benefit term del segundo reclamo, así que recibe los 48 pagos mensuales completos. El último corresponde al 1 de julio de 2028.</p>
+</div>
+</div>
+<div id="verificación-e-interpretación-del-resultado-12" class="section level2 hasAnchor">
+<h2>6. Verificación e interpretación del resultado<a href="problema-13.html#verificaci%C3%B3n-e-interpretaci%C3%B3n-del-resultado-12" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><strong>Verificación numérica.</strong><br />
+La segunda discapacidad empieza el 1 de mayo de 2024. Tres meses de espera llevan al 1 de agosto de 2024. Cuatro años de pagos mensuales equivalen a 48 pagos. Contar 48 pagos desde agosto de 2024 da:</p>
+<p><span class="math display">\[  
+\text{Aug 2024, Sep 2024, ..., Jul 2028}  
+\]</span></p>
+<p>Eso tiene sentido: de agosto de 2024 a julio de 2028 inclusive hay exactamente 48 meses.</p>
+<p><strong>Verificación lógica.</strong><br />
+El período fuera de discapacidad fue de 7 meses, mayor que el off period de 6 meses, así que la segunda discapacidad es separada. Por eso el benefit term que importa es el del segundo reclamo, no el del primero.</p>
+<p><strong>Comparación con opciones.</strong></p>
+<ul>
+<li><strong>A September 1, 2027</strong>: sería demasiado temprano. Proviene de tratar incorrectamente la segunda discapacidad como una continuación del primer reclamo o de no reiniciar correctamente el benefit term.<br />
+</li>
+<li><strong>B April 1, 2028</strong>: sería atractivo si se midiera el benefit term desde May 1, 2024 e incluyera el elimination period dentro de los 4 años. Pero el benefit term es el período durante el cual se pagan beneficios, no el período total desde el inicio de la discapacidad. [R1, Formula Sheet p. 7]<br />
+</li>
+<li><strong>C May 1, 2028</strong>: corresponde a sumar 4 años al inicio de la segunda discapacidad. Ese conteo ignora el elimination period y la estructura mensual de pagos.<br />
+</li>
+<li><strong>D July 1, 2028</strong>: coincide con 48 pagos mensuales desde August 1, 2024 inclusive.<br />
+</li>
+<li><strong>E October 1, 2028</strong>: sobrecuenta el período de beneficios, usualmente por sumar meses adicionales después de ya haber contado los 48 pagos.</li>
+</ul>
+<p><strong>Interpretación final.</strong><br />
+Como la segunda discapacidad es un nuevo reclamo, el asegurado puede recibir una nueva serie completa de beneficios después de un nuevo período de espera de 3 meses. El último pago posible es el 1 de julio de 2028.</p>
+</div>
+<div id="conexión-conceptual-12" class="section level2 hasAnchor">
+<h2>7. Conexión conceptual<a href="problema-13.html#conexi%C3%B3n-conceptual-12" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Este problema pertenece al patrón FAM de <strong>timing contractual</strong>: antes de calcular pagos, hay que decidir qué eventos activan, suspenden o reinician el contrato. Es parecido a problemas de anualidades o seguros donde la diferencia entre “inicio”, “fin”, “pago anticipado” y “pago vencido” cambia la respuesta.</p>
+<p>Una variación importante sería que la segunda discapacidad ocurriera, por ejemplo, el 1 de febrero de 2024. Entonces el tiempo fuera de discapacidad sería solo 4 meses, menor que el off period, y probablemente se trataría como continuación del primer reclamo.</p>
+<p>Un problema relacionado del syllabus sería uno donde se pida identificar cuándo comienzan beneficios bajo long-term care insurance después de satisfacer requisitos de ADLs y un período de espera.</p>
+</div>
+<div id="errores-comunes-con-explicación-del-porqué-12" class="section level2 hasAnchor">
+<h2>8. Errores comunes (con explicación del porqué)<a href="problema-13.html#errores-comunes-con-explicaci%C3%B3n-del-porqu%C3%A9-12" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul>
+<li><p><strong>Contar el benefit term desde la fecha de discapacidad.</strong><br />
+Es atractivo porque la discapacidad empieza en May 1, 2024, pero el benefit term se define como el tiempo máximo durante el cual se pagan beneficios. El elimination period ocurre antes de que comiencen los pagos.</p></li>
+<li><p><strong>No verificar el off period.</strong><br />
+Muchos estudiantes saltan directamente a contar desde la primera discapacidad. Hay que comparar el tiempo de regreso al trabajo con los 6 meses del off period antes de decidir si el reclamo reinicia.</p></li>
+<li><p><strong>Sumar 48 meses al primer pago en lugar de 47.</strong><br />
+Si August 1, 2024 es el pago número 1, entonces el pago número 48 ocurre 47 meses después. Sumar 48 meses daría un mes demasiado tarde.</p></li>
+<li><p><strong>Confundir “mensual” con “anual”.</strong><br />
+El benefit term de 4 años no significa 4 pagos; significa 4 años de pagos mensuales, es decir, <span class="math inline">\(4 \times 12 = 48\)</span> pagos.</p></li>
+<li><p><strong>Error de convención de timing.</strong><br />
+En problemas con fechas de pago, hay que distinguir pagos al inicio del mes versus pagos al final del mes. Aquí las opciones están en días 1 del mes, por lo que el conteo correcto usa fechas de pago mensuales en días 1.</p></li>
+</ul>
+</div>
+<div id="respuesta-final-12" class="section level2 hasAnchor">
+<h2>9. Respuesta final<a href="problema-13.html#respuesta-final-12" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>La segunda discapacidad es separada porque el asegurado estuvo de regreso al trabajo durante 7 meses, que excede el off period de 6 meses. Después del nuevo elimination period de 3 meses, los pagos comienzan el 1 de agosto de 2024. Cuarenta y ocho pagos mensuales desde esa fecha terminan el 1 de julio de 2028.</p>
+<p><span class="math display">\[  
+\boxed{\text{D. July 1, 2028}}  
+\]</span></p>
+<p><strong>Takeaway:</strong> Primero decide si el reclamo reinicia; luego elimina el período de espera; finalmente cuenta <span class="math inline">\(N\)</span> pagos incluyendo el primer pago.</p>
+
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="problema-12.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="problema-14.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": null,
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": null,
+    "text": null
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": null,
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  },
+  "themes": {
+    "theme": "united",
+    "edit": null,
+    "history": null
+  }
+});
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+</body>
+
+</html>
